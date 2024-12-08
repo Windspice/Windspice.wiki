@@ -1,4 +1,4 @@
-Welcome to the Windspice wiki!
+Windspice&copy; Inc.
 
 [Windspice](https://windspice.com/) is a revolutionary e-commerce platform designed to transform the world of business by empowering entrepreneurs, startups, and enterprises of all sizes to thrive in the digital age. Founded with the mission to reshape the future of commerce, Windspice aims to create a seamless and efficient marketplace where businesses, both large and small, can easily connect with their customers and achieve their goals.
 
